@@ -1,0 +1,24 @@
+#File which would be ignored
+
+######################
+### Node Modules #####
+######################
+node_modules/
+
+######################
+####### ENV ##########
+######################
+.env
+
+######################
+####### logs ##########
+######################
+logs/
+
+# public/*+
+!public/*.md
+
+# Build directories
+dist/
+build/
+out/
